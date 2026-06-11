@@ -1,16 +1,40 @@
-## Hi there 👋
+# Sharda Kakkar 👋
 
-<!--
-**shardakakkar/shardakakkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (Data Science) Student  
+📊 Aspiring Data Analyst  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 Skills
+- Power BI
+- Excel
+- SQL (Learning)
+- Python
+- Data Visualization
+
+---
+
+## 📂 Projects
+
+### 📊 Power BI Dashboards
+- HR Analytics Dashboard
+- Sales Analytics Dashboard
+- Customer Analytics Dashboard (coming soon)
+
+### 🐍 Python Projects
+- Iris Classification Analysis
+- Unemployment Analysis
+
+### 🤖 AI Project
+- Which State Am I? (AI Prompt Engineering)
+
+---
+
+## 🎯 Goal
+To become a Data Analyst in a product-based company by 2027.
+
+---
+
+## 🔗 Links
+LinkedIn: https://www.linkedin.com/in/shardakakkar123/
+GitHub: https://github.com/shardakakkar
